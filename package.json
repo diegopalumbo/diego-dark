@@ -4,7 +4,7 @@
   "description": "A pure black, high-contrast dark theme designed for readability, with astigmatism and presbyopia in mind",
   "publisher": "diegopalumbo",
   "author": "Diego Palumbo",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "license": "MIT",
   "icon": "images/icon.png",
   "galleryBanner": {
@@ -42,6 +42,11 @@
         "label": "Diego Dark",
         "uiTheme": "vs-dark",
         "path": "./themes/diego-dark-color-theme.json"
+      },
+      {
+        "label": "Diego Dark Soft",
+        "uiTheme": "vs-dark",
+        "path": "./themes/diego-dark-soft-color-theme.json"
       }
     ]
   }

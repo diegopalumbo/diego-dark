@@ -31,6 +31,23 @@ A pure black, high-contrast dark theme for Visual Studio Code, designed for
 | Properties | `#B9A6FF` lavender | 10.0:1 |
 | Comments (italic) | `#9AA0A6` gray | 8.0:1 |
 
+## Diego Dark Soft
+
+The same palette with less contrast, for dim rooms, long evenings or anyone who
+finds pure black too harsh: a dark gray background (`#16181C`), softer text
+(`#D4D4D4`, 12:1) and muted syntax colors. Code colors stay at 6.6:1 or more,
+comments at 4.8:1 (WCAG AA).
+
+| Element | Diego Dark | Diego Dark Soft |
+|---|---|---|
+| Background | `#000000` | `#16181C` |
+| Text | `#E8E8E8` | `#D4D4D4` |
+| Keywords | `#FF8CC6` | `#E39BC4` |
+| Functions | `#33D6FF` | `#6CC8E8` |
+| Operators | `#FF7B72` | `#E8857E` |
+| Strings | `#A5E075` | `#A9CC8A` |
+| Comments | `#9AA0A6` | `#7F868F` |
+
 ## Suggested settings for comfortable reading
 
 The theme sets colors only. If you have presbyopia, size and spacing matter
@@ -57,7 +74,7 @@ From the Extensions view search for **Diego Dark**, or run:
 code --install-extension diegopalumbo.diego-dark
 ```
 
-Then select it with `Cmd+K Cmd+T` (`Ctrl+K Ctrl+T` on Windows and Linux).
+Then select **Diego Dark** or **Diego Dark Soft** with `Cmd+K Cmd+T` (`Ctrl+K Ctrl+T` on Windows and Linux).
 
 ## License
 
