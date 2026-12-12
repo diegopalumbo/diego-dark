@@ -1,0 +1,4 @@
+.gitignore
+.git/**
+*.vsix
+.DS_Store

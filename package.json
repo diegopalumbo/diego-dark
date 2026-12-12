@@ -1,0 +1,48 @@
+{
+  "name": "diego-dark",
+  "displayName": "Diego Dark",
+  "description": "A pure black, high-contrast dark theme designed for readability, with astigmatism and presbyopia in mind",
+  "publisher": "diegopalumbo",
+  "author": "Diego Palumbo",
+  "version": "1.0.0",
+  "license": "MIT",
+  "icon": "images/icon.png",
+  "galleryBanner": {
+    "color": "#000000",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/diegopalumbo/diego-dark.git"
+  },
+  "bugs": {
+    "url": "https://github.com/diegopalumbo/diego-dark/issues"
+  },
+  "homepage": "https://github.com/diegopalumbo/diego-dark#readme",
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark",
+    "black",
+    "high contrast",
+    "accessibility",
+    "readability",
+    "astigmatism",
+    "rpg",
+    "ibm i"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Diego Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/diego-dark-color-theme.json"
+      }
+    ]
+  }
+}
